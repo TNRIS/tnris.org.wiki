@@ -1,6 +1,7 @@
 ## Wiki Directory
 ### [Home](Home)
 ### Procedures & Workflows
+  - [Create an Issue for Work to be completed](Create-Issue-for-Work)
   - [Adding New Article or Update](Adding-New-Article-Update)
   - [Script Edit](Script-Edit)
   - [Updating Existing Content](Updating-Existing-Content)
