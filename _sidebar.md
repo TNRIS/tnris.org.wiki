@@ -16,8 +16,3 @@
   - [Installing Git](Installing-Git)
   - [Gitflow](Gitflow)
   - [Pull Requests](Pull-Requests)
-### Contacts
-  - [Adam Breznicky](@adambreznicky)
-  - [Jason Kleinert](@JasonKleinert)
-  - [John Haney](@jwhaney)
-  - [Ryan Mitchell](@mitchellryant)
