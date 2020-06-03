@@ -1,8 +1,7 @@
 ## Wiki Directory
 ### [Home](Home)
 ### Procedures & Workflows
-  - [Create an Issue](Create-an-Issue)
-  - [Adding New Article or Update](Adding-New-Article-Update)
+  - [Creating an Issue](Creating-an-Issue)
   - [Script Edit](Script-Edit)
   - [Updating Existing Content](Updating-Existing-Content)
 ### Develop
