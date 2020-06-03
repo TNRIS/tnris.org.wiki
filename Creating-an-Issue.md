@@ -1,6 +1,6 @@
 ### Instructions for creating a new tnris.org issue
 
-The following are instructions for TNRIS employees to create a new issue for the tnris.org website in order for work to be completed or a big or something similar to be fixed. To request work from the dev team on tnris.org, follow the instructions below:
+The following are instructions for TNRIS employees to create a new issue for the tnris.org website in order for work to be completed or a bug or something similar to be fixed. To request work from the dev team on tnris.org, follow the instructions below:
 
 1. Create a new issue in the tnris.org repository [here](https://github.com/TNRIS/tnris.org/issues)
    - click the green 'New Issue' button in the top right to begin creating a new issue
