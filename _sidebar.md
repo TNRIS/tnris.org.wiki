@@ -10,7 +10,7 @@
   - [GIS Forum and Forum Training Updates](GIS-Forum-and-Forum-Training-Updates)
   - [Education and Training Updates](Education-and-Training-Updates)
   - [Standards, Practices, Rules](Standards,-Practices,-Rules)
-### Reference
+### Dev Reference
   - [What is Git?](What-is-Git%3F)
   - [Installing Git](Installing-Git)
   - [Gitflow](Gitflow)

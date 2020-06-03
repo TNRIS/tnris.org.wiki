@@ -1,6 +1,6 @@
 # Education and Training Updates
 
-To create new fiscal year training records for https://tnris.org/education, follow these steps below which have been updated as of August 26, 2019:
+To create new fiscal year training records for https://tnris.org/education, follow these steps below (updated June 3, 2020):
 
 ### Training Classes - Updates within api.tnris.org
 
@@ -18,7 +18,7 @@ The javascript pulls all the records from the Tnris Training table/API that have
 
 ### Training Registration Link
 
-Training Registration for users is handled through an external service provider. When filling out the form for a new training record, or updating an existing one, there is an input to hold a url for that training service providers registration page. This input is required to be filled out. The url populated in the form is sent to the tnris.org/education page front end, and used to send the user to that web page if they click the green 'Register' button for any training record.
+Training Registration for users is handled through an external service provider. When filling out the form for a new training record, or updating an existing one, there is an input to hold a url for that training service providers registration page. This input is required to be filled out in order to create a new record. The url populated in the form is sent to the tnris.org/education page front end (if its set to `Public == True`), and used to send the user to that web page if they click the green 'Register' button for any training record.
 
 ![tnris api training form link](./images/tnris-training-link.png)
 
@@ -35,3 +35,13 @@ A training discount code is provided for students wishing to sign up for trainin
 3. `commit` changes and push to deploy via continuous integration.
 
 __Note__: the discount code only shows up on the education page front-end if there are public records with registration_open = True in the api.
+
+### Training Record Register Button status on Education page (front-end)
+There is currently logic in the `./static/js/training.js` file (__lines 36-79__) that uses today's date compared to the trianing end date, as well as the registration_open status/value coming from the api, to determine the button that should be used for each training record on the education page front-end. The following lists what this logic covers:
+
+- if registration is open and today is prior (less than) to the training end date, set html variable to an active enabled register button with proper link to external registration page.
+- if registration is open and today is equal to or past (greater than) the training end date, set html variable to closed disabled button with no link to registration page.
+  - this catches any training records that may have registration open status equal to True, but the training has already past or is currently happening.
+  - ideally, the registration status should be set to False in the api
+- if registration is closed and today is prior to training end date, set html variable to disabled register button with no link to registration page
+- if registration is closed and today is equal to or past (greater than) the training end date, set html variable to disabled closed button with no link
